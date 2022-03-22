@@ -2,5 +2,5 @@
 
 ## This Wiki includes
 * Bakkes Mod Installation
-*  Epic Games Custom Maps (Manual Method)
+* Epic Games Custom Maps (Manual Method)
 * Epic Games Custom Maps (Automated Method) (Work In progress)
